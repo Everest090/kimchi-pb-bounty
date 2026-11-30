@@ -7,7 +7,7 @@ import { pathToFileURL } from "node:url";
  * Its length is measured in Unicode code points, not UTF-16 units or bytes.
  */
 export const ENTRY_TEXT =
-  "Yellow mustard belongs on watermelon because the vinegar sharpens its watery sweetness while the mustard seeds add the crunch it never had\u2014a pickle that skipped the cucumber.";
+  "Capers belong on a cinnamon roll because their brine cuts the icing's fat and their salt makes the sugar taste louder\u2014a deli counter that wandered into a bakery.";
 
 export const MIN_CODE_POINTS = 1;
 export const MAX_CODE_POINTS = 199;

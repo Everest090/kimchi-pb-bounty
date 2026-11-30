@@ -2,9 +2,9 @@
 
 Entry for make.fun's **Defend Your Weirdest Food Combo in One Line** bounty.
 
-> Yellow mustard belongs on watermelon because the vinegar sharpens its watery
-> sweetness while the mustard seeds add the crunch it never had—a pickle that
-> skipped the cucumber.
+> Capers belong on a cinnamon roll because their brine cuts the icing's fat and
+> their salt makes the sugar taste louder—a deli counter that wandered into a
+> bakery.
 
 [![bounty](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 [![rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/Everest090/kimchi-pb-bounty/rank.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
