@@ -2,8 +2,9 @@
 
 Entry for make.fun's **Defend Your Weirdest Food Combo in One Line** bounty.
 
-> Blue cheese belongs on a ginger snap because the salt and fat need the cookie's
-> heat to cut them—a cheeseboard that finally admitted it was dessert.
+> Yellow mustard belongs on watermelon because the vinegar sharpens its watery
+> sweetness while the mustard seeds add the crunch it never had—a pickle that
+> skipped the cucumber.
 
 [![bounty](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 [![rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/Everest090/kimchi-pb-bounty/rank.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
